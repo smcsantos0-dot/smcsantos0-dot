@@ -10,6 +10,8 @@
 ![Foco](https://img.shields.io/badge/FOCO-WEB%20%2B%20JOGOS-15151D?style=for-the-badge&labelColor=B5122C)
 ![GitHub](https://img.shields.io/badge/GITHUB-smcsantos0--dot-15151D?style=for-the-badge&logo=github&logoColor=white&labelColor=B5122C)
 
+[![Acessar meu portfólio](https://img.shields.io/badge/ACESSAR%20MEU%20PORTF%C3%93LIO-B5122C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://smcsantos0-dot.github.io/portfolio-samuel/)
+
 </div>
 
 ---
@@ -70,6 +72,8 @@ Tenho **16 anos** e atualmente curso **Programação Web**. Estou desenvolvendo 
 Site para apresentar meus conhecimentos, habilidades e projetos de programação, com visual vermelho e preto e layout responsivo.
 
 **Tecnologias:** `HTML5` `CSS3` `JavaScript` `Bootstrap`
+
+[![Visitar portfólio](https://img.shields.io/badge/VISITAR%20PORTF%C3%93LIO-B5122C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://smcsantos0-dot.github.io/portfolio-samuel/)
 
 ### ⚔️ AVANTROX — RPG em desenvolvimento
 
